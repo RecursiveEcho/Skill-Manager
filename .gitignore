@@ -1,0 +1,10 @@
+node_modules/
+.build-cache/
+.tools/
+dist/
+dist-cli/
+dist-electron/
+release/
+.test-temp/
+scripts/migrate-initial.mjs
+resources/migration-manifest.mjs
